@@ -3,7 +3,7 @@
 
 SmartSpam is a machine learning-based application designed to detect unwanted and suspicious messages in SMS and Emails. It uses Natural Language Processing (NLP) and Machine Learning algorithms to classify messages as Spam or Ham (Not Spam).
 
-🌐 **Live Website:** https://spam-detection-k8y8ybgkvdmwryvzt86k7c.streamlit.app/
+🌐 **Live Website: https://spamdetection-k8y8ybgkvdmwryvzt86k7c.streamlit.app/
 
 ---
 
